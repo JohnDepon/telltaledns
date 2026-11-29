@@ -1764,6 +1764,26 @@ fn render_groups(
     }
 }
 
+/// The pipeline stages' histograms.
+fn render_stages(w: &mut PromWriter, ex: &telltale_telemetry::export::Exported) {
+    w.family(
+        "telltale_stage_duration_seconds",
+        "histogram",
+        "Time spent in a pipeline stage, per query that went through it (stage=upstream: waiting for upstreams; stage=dnssec: the DNSSEC validation's own time for the query's own miss, after its answer arrived, within the upstream stage).",
+    )
+    .histogram(
+        "telltale_stage_duration_seconds",
+        &[("stage", "upstream")],
+        &ex.stage_upstream,
+    )
+    // REQ: OBS-001, DNS-011 (ADR-202) — the validation's own time, built the same way.
+    .histogram(
+        "telltale_stage_duration_seconds",
+        &[("stage", "dnssec")],
+        &ex.stage_dnssec,
+    );
+}
+
 fn render_exported(w: &mut PromWriter, src: &Sources) {
     // REQ: OBS-005 (issue #108) — the rows and the group table they are numbered by, read
     // together: a reload moves the rows and swaps the table under this lock.
@@ -1771,16 +1791,7 @@ fn render_exported(w: &mut PromWriter, src: &Sources) {
         let agg = src.pipeline.telemetry.aggregates();
         (agg.exported.clone(), src.pipeline.current())
     };
-    w.family(
-        "telltale_stage_duration_seconds",
-        "histogram",
-        "Time spent in a pipeline stage, per query that went through it (stage=upstream: waiting for upstreams).",
-    )
-    .histogram(
-        "telltale_stage_duration_seconds",
-        &[("stage", "upstream")],
-        &ex.stage_upstream,
-    );
+    render_stages(w, &ex);
 
     w.family(
         "telltale_upstream_duration_seconds",
