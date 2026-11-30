@@ -245,6 +245,8 @@ fn obs_005_render_includes_core_families() {
         "telltale_udp_received_total",
         "telltale_tcp_connections_total",
         "telltale_tcp_stalled_closed_total",
+        "telltale_doh_stalled_closed_total",
+        "telltale_doh_idle_closed_total",
     ] {
         assert!(
             text.contains(&format!("# TYPE {family} ")),
