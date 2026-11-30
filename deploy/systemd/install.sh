@@ -106,6 +106,9 @@ else
   UI_LANG="$(ui_lang_locale)"
   case " $LOCALE_LANGS " in *" $UI_LANG "*) ;; *) UI_LANG=en ;; esac
 fi
+# TELLTALE_LANG is the installer's own: nothing it runs gets it (the binary warns about a TELLTALE_
+# variable it doesn't know).
+unset TELLTALE_LANG
 
 # BEGIN i18n — deploy/systemd/portwait-test.sh and update-units-test.sh cut this block out and
 # set UI_LANG=en before sourcing it, so keep it free of the script's other functions and variables.
