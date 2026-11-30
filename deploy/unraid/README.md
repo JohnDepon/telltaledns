@@ -16,7 +16,10 @@
    curl -fsSL -o /mnt/user/appdata/telltale/config/telltale.toml \
      https://raw.githubusercontent.com/paimonsoror/telltaledns/main/deploy/compose/telltale.toml
    ```
-   Without a `telltale.toml` the built-in defaults apply.
+   The template mounts this folder at `/etc/telltale` inside the container, so TelltaleDNS reads
+   it as `/etc/telltale/telltale.toml`, the path it looks for by default. (Unraid's template page
+   shows the host folder in the field and the container path under it.) Without a
+   `telltale.toml` the built-in defaults apply.
 3. **Docker → Add Container**, pick **TelltaleDNS** under *Template*, set **Fixed IP address** to a
    free address on your LAN, and **Apply**.
 4. Open the web UI (the container's icon → **WebUI**) and sign in with the setup token in
