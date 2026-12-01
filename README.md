@@ -56,7 +56,7 @@ curl -fsSLO https://raw.githubusercontent.com/paimonsoror/telltaledns/main/deplo
 docker compose up -d
 docker compose exec telltale telltale auth setup-token     # then open http://<host>:8053/
 ```
-Kubernetes (Helm), clustering, and moving from Pi-hole or Technitium are covered in [`docs/running.md`](docs/running.md).
+Kubernetes (Helm) is covered in [`docs/running/kubernetes.md`](docs/running/kubernetes.md); clustering, and moving from Pi-hole or Technitium, in [`docs/running.md`](docs/running.md).
 
 **Status:** pre-1.0. Tagged [releases](https://github.com/paimonsoror/telltaledns/releases) are stable (`latest`), and `edge` is built from every commit on `main`. Releases before 1.0 can still change configuration keys and APIs, and their notes call out every such change; the [roadmap](spec/10-roadmap-and-tasks.md) shows what's next. Project site: **https://paimonsoror.github.io/telltaledns/**
 
