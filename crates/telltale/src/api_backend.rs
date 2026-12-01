@@ -1151,6 +1151,11 @@ impl Backend for ApiBackend {
                     });
                     v.healthy = v.checks.iter().all(|c| c.ok);
                 }
+                // REQ: FLT-005 (ADR-220) — the sites groups name, and the nodes at them.
+                if let Some(check) = crate::site_scope::check(&cfg, &v.nodes, c.is_primary()) {
+                    v.checks.push(check);
+                    v.healthy = v.checks.iter().all(|c| c.ok);
+                }
                 v.conflicts = crate::replication::conflicts(&cfg)
                     .into_iter()
                     .map(|k| telltale_api::model::ClusterConflict {
@@ -3886,6 +3891,7 @@ fn client_info(c: &telltale_config::ClientConfig, managed: &[String]) -> ClientI
         },
         effective_groups: c.groups.iter().map(ToString::to_string).collect(),
         groups_from: "device".to_owned(),
+        groups_by_site: Vec::new(),
         kind: c.kind.map(|k| k.as_str().to_owned()),
         identity: None,
     }
