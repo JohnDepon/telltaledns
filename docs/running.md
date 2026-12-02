@@ -105,7 +105,7 @@ The container uses the host network, a read-only root filesystem, and only `NET_
 Then point your router's DHCP DNS server setting at the Pi's address so every device uses it.
 
 ## Unraid
-`deploy/unraid/telltale.xml` is a Docker template for Unraid 6.10 and later. From the Unraid terminal:
+`deploy/unraid/telltale.xml` is a community-supported Docker template for Unraid 6.10 and later (contributed and tested by a user; not listed in Community Applications). From the Unraid terminal:
 ```sh
 curl -fsSL -o /boot/config/plugins/dockerMan/templates-user/my-TelltaleDNS.xml \
   https://raw.githubusercontent.com/paimonsoror/telltaledns/main/deploy/unraid/telltale.xml
