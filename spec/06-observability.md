@@ -93,6 +93,7 @@ A custom, append-only columnar segment format optimized for "filter by time, cli
 | `telltale_upstream_requests_total` | counter | `node, upstream, outcome` |
 | `telltale_upstream_duration_seconds` | histogram | `node, upstream, protocol` |
 | `telltale_upstream_breaker_state` | gauge | `node, upstream` |
+| `telltale_upstream_breaker_opens_total` (UPS-006, ADR-232) | counter | `cause` (`consecutive`, `rate`), summed over the upstreams |
 | `telltale_cache_entries`, `telltale_cache_bytes`, `telltale_cache_hits_total`, `telltale_cache_misses_total`, `telltale_cache_stale_served_total`, `telltale_cache_prefetch_total`, `telltale_cache_evictions_total` | | `node` |
 | `telltale_filter_rules`, `telltale_filter_snapshot_version`, `telltale_filter_compile_seconds`, `telltale_list_entries{list}` | | |
 | `telltale_blocked_total` | counter | `node, group, list` (cardinality bounded by #lists) |
