@@ -115,6 +115,7 @@ Thank you to everyone who helps make TelltaleDNS better, whether by reporting wh
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/sampl3x"><img src="https://avatars.githubusercontent.com/u/22300802?v=4?s=100" width="100px;" alt="sampl3x"/><br /><sub><b>sampl3x</b></sub></a><br /><a href="https://github.com/paimonsoror/telltaledns/issues?q=author%3Asampl3x" title="Bug reports">🐛</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/chroonag"><img src="https://avatars.githubusercontent.com/u/35899234?v=4?s=100" width="100px;" alt="Daniel"/><br /><sub><b>Daniel</b></sub></a><br /><a href="https://github.com/paimonsoror/telltaledns/issues/133" title="Ideas, Planning, & Feedback">🤔</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/grahamfairbank"><img src="https://avatars.githubusercontent.com/u/114204805?v=4?s=100" width="100px;" alt="Graham Fairbank"/><br /><sub><b>Graham Fairbank</b></sub></a><br /><a href="https://github.com/paimonsoror/telltaledns/commits?author=grahamfairbank" title="Documentation">📖</a></td>
     </tr>
   </tbody>
 </table>
