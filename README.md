@@ -1,4 +1,9 @@
-# TelltaleDNS
+<h1 align="center">
+  <img src="site/assets/logo.svg" alt="" width="48" height="48" align="absmiddle">
+  TelltaleDNS
+</h1>
+
+<div align="center">
 
 [![CI](https://github.com/paimonsoror/telltaledns/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paimonsoror/telltaledns/actions/workflows/ci.yml?query=branch%3Amain)
 [![CodeQL](https://github.com/paimonsoror/telltaledns/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/paimonsoror/telltaledns/security/code-scanning?query=branch%3Amain)
@@ -6,7 +11,11 @@
 [![License: Apache-2.0 OR MIT](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue.svg)](#license)
 [![Dependabot](https://img.shields.io/badge/dependabot-enabled-025e8c?logo=dependabot)](https://github.com/paimonsoror/telltaledns/pulls?q=is%3Apr+author%3Aapp%2Fdependabot)
 
+**Languages:** English · 简体中文 (installer) · web UI translations in progress: 简体中文, Français, Русский · [help translate](https://paimonsoror.github.io/telltaledns/dev-languages.html)
+
 **See every question. Answer on your terms.**
+
+</div>
 
 Every connection on your network starts with a DNS lookup. TelltaleDNS answers it in microseconds, filters it by your rules per device, and shows you exactly who asked, what they asked, and why it answered the way it did. It runs on a Raspberry Pi, in Kubernetes, or on both as one cluster that keeps answering even when parts of it fail.
 
