@@ -11,7 +11,9 @@
 [![License: Apache-2.0 OR MIT](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue.svg)](#license)
 [![Dependabot](https://img.shields.io/badge/dependabot-enabled-025e8c?logo=dependabot)](https://github.com/paimonsoror/telltaledns/pulls?q=is%3Apr+author%3Aapp%2Fdependabot)
 
-**Languages:** English · 简体中文 (installer) · web UI translations in progress: 简体中文, Français, Русский · [help translate](https://paimonsoror.github.io/telltaledns/dev-languages.html)
+<!-- languages:begin -->
+**Languages:** web UI in English, Français (99%), Русский (88%) and 简体中文 (89%) · installer in English and 简体中文 · [help translate](https://paimonsoror.github.io/telltaledns/dev-languages.html)
+<!-- languages:end -->
 
 **See every question. Answer on your terms.**
 
