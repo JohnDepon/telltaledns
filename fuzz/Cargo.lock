@@ -2271,6 +2271,7 @@ dependencies = [
  "rustls",
  "serde",
  "telltale-config",
+ "telltale-net",
  "telltale-proto",
  "telltale-recursor",
  "thiserror",
