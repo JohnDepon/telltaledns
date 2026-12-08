@@ -207,7 +207,9 @@ an `info` line and nothing else (not an error: the section is shared).
 `telltale_kubernetes_pods` and `telltale_kubernetes_workloads` gauges, `telltale_kubernetes_table_age_
 seconds`, `telltale_kubernetes_watch_errors_total`, `telltale_kubernetes_sync_total{result}`. Health
 (OBS-015): `kubernetes_stale` is **degraded** when enabled on this node and the table is older than 15
-minutes (reason text: "pods may be named by address until the API server is reachable"). PrometheusRule
+minutes (reason text: "pods may be named by address until the API server is reachable"); `kubernetes_table_missing`
+is **degraded** on a resolver pod that went 30 s without the table it waited for (ADR-249), until one comes.
+Both show on the overview's Kubernetes line. PrometheusRule
 `TelltaleDNSKubernetesWatchStale` on the same condition. No new `AlertWhen` (the health level covers it).
 
 ## 11. Performance
