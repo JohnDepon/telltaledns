@@ -355,6 +355,10 @@ fn obs_005_render_includes_core_families() {
         "telltale_tcp_stalled_closed_total",
         "telltale_doh_stalled_closed_total",
         "telltale_doh_idle_closed_total",
+        "telltale_doh_retries_total",
+        "telltale_doq_handshake_timeouts_total",
+        "telltale_doq_idle_closed_total",
+        "telltale_doq_retries_total",
     ] {
         assert!(
             text.contains(&format!("# TYPE {family} ")),
