@@ -611,7 +611,7 @@ pub(crate) fn view(
 }
 
 /// The event log, newest first.
-fn events_view(c: &Cluster) -> Vec<telltale_api::model::ClusterEvent> {
+pub(crate) fn events_view(c: &Cluster) -> Vec<telltale_api::model::ClusterEvent> {
     use telltale_api::model::ClusterEvent;
     let mut events: Vec<ClusterEvent> = c
         .events()
