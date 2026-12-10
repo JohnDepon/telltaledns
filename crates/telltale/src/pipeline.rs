@@ -7036,6 +7036,10 @@ mod flight_tests;
 mod stage_tests;
 
 #[cfg(test)]
+#[path = "pipeline_recursive_tests.rs"]
+mod recursive_tests;
+
+#[cfg(test)]
 mod policy_tests {
     use telltale_cache::CachePolicy;
     use telltale_config::{Cidr, RateLimitConfig};
