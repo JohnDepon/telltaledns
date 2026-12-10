@@ -7040,6 +7040,10 @@ mod stage_tests;
 mod recursive_tests;
 
 #[cfg(test)]
+#[path = "pipeline_other_rcode_tests.rs"]
+mod other_rcode_tests;
+
+#[cfg(test)]
 mod policy_tests {
     use telltale_cache::CachePolicy;
     use telltale_config::{Cidr, RateLimitConfig};
